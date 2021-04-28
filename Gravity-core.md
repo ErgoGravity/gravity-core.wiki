@@ -47,9 +47,9 @@ This file contains the functions used to make the adaptor.
 
 ## contracts/ergo
 ### gravity.scala
-* See [gravity](./Gravity).
+* See [gravity](./Gravity-contract).
 ### nebula.scala
-* See [nebula](./Nebula.md).
+* See [nebula](./Nebula-contract).
 
 ## oracle/node
 ### node.go
