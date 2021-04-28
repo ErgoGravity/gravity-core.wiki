@@ -1,5 +1,3 @@
-		
-# Ergo Adaptor
 This document describes the methods and functions required to make an adaptor based on `interface.go` principles.
 
 
