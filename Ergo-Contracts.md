@@ -1,6 +1,6 @@
 # Contracts
 
-## Gravity Contarct
+## Gravity Contract
 
 This contract is used to keep the record of current `Consuls`. 
 
