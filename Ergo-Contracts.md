@@ -6,7 +6,7 @@ This contract is used to keep the record of current `Consuls`.
 
 Register values:
 - R4: the `BFT` value
-- R5: list of `Consuls` to be used for changing the `Oracles`
+- R5: list of `Consuls`
 - R6: the list of `a` parts of signature of form `(a,z)`
 - R7: the list of `z` parts of signature of form `(a,z)`
 
@@ -38,7 +38,7 @@ There are for boxes that form this contract:
 - `Pulse Token Repository`: Contains a large enough amount of `Signal Tokens`. On any new pulse, a new `Signal` is created, which uses a `Signal Token` from this repository (obviously with some required ERG). 
 - `Signal Box`: contains a signal token and will be consumed by UserSC. When `UserSC` consumes a signal box, the signal token along with it's ERG, will be returned to Pulse Token Repository.
 
-//pulse token repo and signal contracts: to be completed
+//pulse token repo and signal contracts
 
 
 ### Functions
@@ -61,10 +61,10 @@ There are for boxes that form this contract:
     - DataInputs:
         - `Oracle Box` as the first `DataInput`
     - Outputs:
-        - First output is a `Pulse Box` which its pulse id is increased by one. The value of `Message Hash` is in `R4` , signatures in `R5`, `R6` register and `R7` is in pulse id.
-            - `Message Hash` is the hex decoded data of the request 
+        - First output is a `Pulse Box` which its pulse id is increased by one. The value of `Message Hash` is in `R4`, signatures in `R5`, `R6` register and `R7` is in pulse id.
+            - `Message Hash` is the hex decoded data of the request.
         - Second output is from `Pulse Token Repository` type. The number of tokens in repository must exactly be reduced by one (and some Erg for token transfer). Other properties must remain unchanged.
-        - Third output, one `Signal Box` which contains the withdrawn token from the repository.
+        - Third output is one `Signal Box` which contains the withdrawn token from the repository.
         - Fee box
         - Other boxes
 
@@ -88,9 +88,9 @@ There are for boxes that form this contract:
 
 
 ## Proxy
-The proxy resides between Gravity and Ergo node, and is reponsible for all offchain logics. Since the contracts of Ergo cannot be used by function calls (like Ethereum and Waves), the proxy mimics this for Gravity.
+The proxy resides between Gravity and Ergo node, and is responsible for all offchain logics. Since the contracts of Ergo cannot be used by function calls (like Ethereum and Waves), the proxy mimics this for Gravity.
 
-This `swimlane` shows the role of proxy and it's coresponding actions: [see in swimlane.io](https://swimlanes.io/d/ImsobnAa0)
+This `swimlane` shows the role of proxy and it's corresponding actions: [see in swimlane.io](https://swimlanes.io/d/ImsobnAa0)
 
 <img src="https://raw.githubusercontent.com/mhssamadani/gravity-core/dev/docs/swimlane1.png" width="600" height="800">
 
